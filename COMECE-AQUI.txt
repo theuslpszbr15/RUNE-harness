@@ -1,0 +1,25 @@
+RUNE 0.7.9
+==========
+
+1. Extrai esta pasta onde quiser.
+2. Dois cliques em instalar-rune.cmd (instala, builda e deixa o comando RUNE global).
+3. Abre um cmd novo em qualquer pasta e digita: RUNE
+   Ele abre a TUI e pergunta se quer abrir tambem a versao web.
+
+Publicar no GitHub (dentro desta pasta, com teu login do Git):
+   powershell -ExecutionPolicy Bypass -File .\publicar.ps1
+Ele confere a versao, varre segredo, commita, mescla o commit inicial
+sem force push, publica a main e a tag v0.7.9.
+
+Novidades 0.7.9:
+- Trocar de modelo direto no chat: popover compacto (estilo Copilot)
+  no nome do modelo no topo ou no chip de modelo do composer, com
+  busca, grupos por provedor, nome limpo sem models/ e clique que
+  troca na hora. O modal gigante acabou.
+- Link "Pegar chave" em cada provedor no Conectar e link grande
+  "Criar conta e pegar a chave de API" no formulario, clicavel.
+- Gemini corrigido: a lista do Google devolve models/gemini-... e o
+  chat quer o id sem o prefixo; era isso que quebrava todo modelo
+  escolhido da lista. Config antiga com prefixo volta a funcionar.
+  Modelos que nao sao de chat saem da lista e erro de chave/modelo
+  vira frase clara em pt-BR dizendo o que fazer.

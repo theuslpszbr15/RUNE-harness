@@ -1,0 +1,31 @@
+{
+	"name": "rune",
+	"version": "0.7.9",
+	"description": "RUNE — harness de IA no terminal e no navegador. Qualquer API, login com GitHub Copilot.",
+	"type": "module",
+	"bin": {
+		"rune": "./dist/cli.js"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"build": "tsc",
+		"dev": "tsx src/cli.tsx",
+		"start": "node dist/cli.js",
+		"typecheck": "tsc --noEmit",
+		"test": "node --import tsx --test --test-concurrency=2 tests/*.test.ts tests/*.test.tsx"
+	},
+	"dependencies": {
+		"ink": "^6.8.0",
+		"react": "^19.1.0"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"@types/react": "^19.3.0",
+		"ink-testing-library": "^4.0.0",
+		"tsx": "^4.19.2",
+		"typescript": "^5.7.2"
+	},
+	"license": "MIT"
+}
